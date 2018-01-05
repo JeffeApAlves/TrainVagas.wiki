@@ -15,7 +15,7 @@ Toda a logica de negocio se encontra na camada dominio.
 
 Esse diagrama representa uma abstracao high level da implementacao, nao faz parte do portifolio de diagramas  do padrao UML.
 
-![](attached/Arquitetura.png)
+![](https://github.com/JeffeApAlves/TrainVagas/blob/master/doc/attached/Arquitetura.png)
 
 ---
 
