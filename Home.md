@@ -26,7 +26,7 @@ As informacoes no arquivo de entrada estao estruturadas na forma de propriedades
 
 **1. Mapeamentos das estacoes**
 
-	graph.routes = AB5, BC4, CD8, DC8, DE6, AD5, CE2, EB3, AE7
+`graph.routes = AB5, BC4, CD8, DC8, DE6, AD5, CE2, EB3, AE7`
 	
 ![](https://github.com/JeffeApAlves/TrainVagas/blob/master/doc/attached/map.png)
 
