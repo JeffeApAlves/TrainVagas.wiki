@@ -42,7 +42,7 @@ As informacoes no arquivo de entrada estao estruturadas na forma de propriedades
 
 **2. Mapeamento das rotas para calculo da distancia**
 
-	distance.routes	= A-B-C , A-D , A-D-C , A-E-B-C-D , A-E-D
+`distance.routes	= A-B-C , A-D , A-D-C , A-E-B-C-D , A-E-D`
 
 **Caracteristicas:**
 * Hifem de separacao e opcional
