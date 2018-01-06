@@ -28,7 +28,7 @@ As informacoes no arquivo de entrada estao estruturadas na forma de propriedades
 
 	graph.routes = AB5, BC4, CD8, DC8, DE6, AD5, CE2, EB3, AE7
 	
-![](attached/map.png)
+![](https://github.com/JeffeApAlves/TrainVagas/blob/master/doc/attached/map.png)
 
 **Caracterisitcas:**
 * Numeros decimais usar '.'
@@ -277,7 +277,7 @@ Versao (online): [[click para mais detalhes]](https://rails-mobility-system.000w
 Tests cases para serem utilizado com o framework JUnit. Para cada classe da aplicacao existe uma classecom o mesmo none e um sufixo 'Test'
 
 
-![](attached/testscase.png)
+![](https://github.com/JeffeApAlves/TrainVagas/blob/master/doc/attached/testscase.png)
 
 ----
 
@@ -346,9 +346,9 @@ towns, route, graph, starting and ending town,railroad services,stops
 
 compute the distance, shortest route
 	
-[Instrucoes](attached/desafioVAGASp&d2017.pdf)
+[Instrucoes](https://github.com/JeffeApAlves/TrainVagas/blob/master/doc/attached/desafioVAGASp&d2017.pdf)
 
-[Desafio](attached/desafioVAGAS3TrainsVagadeDesenvolvedorRuby.pdf)
+[Desafio](https://github.com/JeffeApAlves/TrainVagas/blob/master/doc/attached/desafioVAGAS3TrainsVagadeDesenvolvedorRuby.pdf)
 
 ----
 
