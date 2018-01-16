@@ -367,8 +367,6 @@ Segue o link dos repositorios e da documentacao completa gerada pela ferramenta 
 
 Foran disponibilizados 2 links. A versao local pode apresentar problemas devido a exclusao dos arquivos .js necessaria antes do envio. 
  
-[Repositorio do projeto (Google Drive)](https://drive.google.com/open?id=0B1Y36ILbPc_-MW5laDVsWmFLNGs)
-
 [Documentacao (local)](html/index.html)
 
 [Documentacao (online)](https://rails-mobility-system.000webhostapp.com/index.html)
