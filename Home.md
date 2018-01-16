@@ -336,19 +336,14 @@ Abaixo podemos visualizar a saida no console.
 
 
 ## Engenharia de requisitos
-Para prospeccao dos requistos foi utilizado como material o documento do link desafio fornecido pelo **vagas.com**
 
 **Atributos/entidades (substantivos do texto)**
 
 towns, route, graph, starting and ending town,railroad services,stops
 
-**Metodos (verbos do texto)**
+**Métodos (verbos do texto)**
 
 compute the distance, shortest route
-	
-[Instrucoes](https://github.com/JeffeApAlves/TrainVagas/blob/master/doc/attached/desafioVAGASp&d2017.pdf)
-
-[Desafio](https://github.com/JeffeApAlves/TrainVagas/blob/master/doc/attached/desafioVAGAS3TrainsVagadeDesenvolvedorRuby.pdf)
 
 ----
 
